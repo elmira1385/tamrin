@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+}
+main{
+    display: flex;
+}
+.one{
+    background-color: aqua;
+    width: 200px;
+    height: 200px;
+    transition: all ease 2s;
+}
+.one:hover{
+   background-color: bisque;
+      transform: scaleX(3);
+
+}
+
